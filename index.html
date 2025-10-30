@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan a Tour</title>
+  <meta name="description" content="Plan your trip with custom itineraries, discover destinations, and join travel communities." />
+  <meta name="theme-color" content="#0f766e" />
+  <!-- Canonical is set per-route via react-helmet-async -->
+  
+  <!-- PWA manifest -->
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Preload hero image to improve LCP on Home (responsive hints) -->
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1024&q=75"
+        imagesrcset="
+          https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=640&q=60&fm=avif 640w,
+          https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1024&q=60&fm=avif 1024w,
+          https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=60&fm=avif 1600w,
+          https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=60&fm=avif 2340w"
+        imagesizes="(max-width: 640px) 640px, (max-width: 1024px) 1024px, (max-width: 1600px) 1600px, 2340px" />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="dns-prefetch" href="//images.unsplash.com" />
+  <link rel="dns-prefetch" href="//res.cloudinary.com" />
+  <link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://res.cloudinary.com/dfnpgl0bb/image/upload/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://res.cloudinary.com/dfnpgl0bb/image/upload/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://res.cloudinary.com/dfnpgl0bb/image/upload/c_scale,w_32/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="https://res.cloudinary.com/dfnpgl0bb/image/upload/c_scale,w_48/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="https://res.cloudinary.com/dfnpgl0bb/image/upload/c_scale,w_96/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png" />
+    <link rel="icon" type="image/png" sizes="200x200" href="https://res.cloudinary.com/dfnpgl0bb/image/upload/c_scale,w_192/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

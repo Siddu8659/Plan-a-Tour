@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plan-a-tour.example.com/sitemap.xml

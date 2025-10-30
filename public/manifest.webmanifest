@@ -1,0 +1,20 @@
+{
+  "name": "Plan a Tour",
+  "short_name": "PlanTour",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "https://res.cloudinary.com/dfnpgl0bb/image/upload/c_scale,w_192/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://res.cloudinary.com/dfnpgl0bb/image/upload/c_scale,w_512/v1754735932/ChatGPT_Image_Aug_9_2025_04_08_32_PM_ekvene.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
